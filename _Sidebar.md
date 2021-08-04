@@ -1,7 +1,7 @@
 - [Home](https://github.com/codestates/DEVzine-port/wiki)
 - Team
   - [Team Introduction](https://github.com/codestates/DEVzine-port/wiki/Team-Introduction)
-  - [Team Rule](https://github.com/codestates/DEVzine-port/wiki/Team-Rules)
+  - [Team Rule](https://github.com/codestates/DEVzine-port/wiki/Team-Rule)
 - Plan
   - [Requirements](https://github.com/codestates/DEVzine-port/wiki/Requirements)
   - [DB schema](https://github.com/codestates/DEVzine-port/wiki/DB-Schema)
