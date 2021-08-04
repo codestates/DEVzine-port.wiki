@@ -62,7 +62,6 @@
 <br>
 ## Contributions Page
 ![12_기고신청 페이지 (1920px)_수정](https://user-images.githubusercontent.com/81145387/128174443-c38fde65-f475-40cb-93e8-4356d7a29803.jpg)
-
 <br>
 <br>
 <br>
