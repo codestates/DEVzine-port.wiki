@@ -1,4 +1,4 @@
-# MonggoDB
+# MongoDB
 ## Model
 ```shell
 database (instance) : devzin
