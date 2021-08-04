@@ -1,0 +1,13 @@
+- [Home](https://github.com/codestates/DEVzine-port/wiki)
+- Team
+  - [Team Introduction](https://github.com/codestates/gallery-port/wiki/Team-Introduction)
+  - [Team Rule](https://github.com/codestates/gallery-port/wiki/Team-Rules)
+- Plan
+  - [Requirements](https://github.com/codestates/gallery-port/wiki/Requirements)
+  - [DB schema](https://github.com/codestates/gallery-port/wiki/DB-Schema)
+  - [Wireframe](https://github.com/codestates/gallery-port/wiki/Wireframe)
+  - [UI Design](https://github.com/codestates/gallery-port/wiki/UI-Design)
+  - [Features](https://github.com/codestates/gallery-port/wiki/Features)
+  - [API Documentation](https://github.com/codestates/DEVzine-port/wiki/API-Documentation)
+  - [Flow Chart](https://github.com/codestates/gallery-port/wiki/Flow-Chart)
+- [Tech References](https://github.com/codestates/gallery-port/wiki/Tech-References)
