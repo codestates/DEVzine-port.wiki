@@ -1,1 +1,1 @@
-![api](https://media.discordapp.net/attachments/872394751394086922/872394786563305512/screencapture-notion-so-API-Documentation-28c45615b6db4877b5ed4c342696e872-2021-08-04-17_23_43.png?width=90&height=1138)
+![api](https://cdn.discordapp.com/attachments/872394751394086922/872394786563305512/screencapture-notion-so-API-Documentation-28c45615b6db4877b5ed4c342696e872-2021-08-04-17_23_43.png)
