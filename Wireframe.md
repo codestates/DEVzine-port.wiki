@@ -9,7 +9,7 @@
 <br>
 <br>
 ## Article List Page
-![03_매거진 리스트 페이지 (1920px)](https://user-images.githubusercontent.com/81145387/128133596-dfe46655-1e61-4a3e-a4b8-f5562c37fdd6.jpg)
+![03_매거진 리스트 페이지 (1920px)_수](https://user-images.githubusercontent.com/81145387/128135714-18a16d8c-7b67-4cda-9ea9-fe4398d27ca4.jpg)
 <br>
 <br>
 <br>
