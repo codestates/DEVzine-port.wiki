@@ -1,5 +1,5 @@
 ## Client Side flow chart
-![FlowChart_FE](https://user-images.githubusercontent.com/81145387/128132471-6ffb1464-4a3d-4661-a1d7-ffdfb1965c43.jpg) 
+![FlowChart_FE](https://user-images.githubusercontent.com/81145387/128132743-a460ec7f-102d-41f2-9d98-9bc9ff118b1e.jpg)
 <br>
 <br>
 <br>
