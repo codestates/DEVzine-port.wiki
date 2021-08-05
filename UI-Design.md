@@ -5,6 +5,11 @@
 <br>
 <br>
 ## Article List Page (작업 중)
+![Article List (1440px)](https://user-images.githubusercontent.com/81145387/128357943-c6bd1a5e-61e2-400d-bb2f-6fb0275c79ed.jpg)
+<br>
+<br>
+<br>
+<br>
 ## Sign In Modal
 ![SignIn (modal)](https://user-images.githubusercontent.com/81145387/128345737-bfe04583-3431-4c07-a4ad-f82d7823999e.jpg)
 <br>
