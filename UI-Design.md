@@ -4,8 +4,8 @@
 <br>
 <br>
 <br>
-## Article List Page (작업 중)
-![Article List (1440px)](https://user-images.githubusercontent.com/81145387/128357943-c6bd1a5e-61e2-400d-bb2f-6fb0275c79ed.jpg)
+## Article List Page
+![Article List (1440px) (1)](https://user-images.githubusercontent.com/81145387/128358465-5abfea83-46e0-4fdd-8955-82d5c0aee217.jpg)
 <br>
 <br>
 <br>
