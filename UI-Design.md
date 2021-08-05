@@ -1,5 +1,5 @@
 ## Landing Page
-![Landing (1440px)](https://user-images.githubusercontent.com/81145387/128345607-f7756aca-b89b-4192-a47a-088c91d6d6c6.jpg)
+![Landing (1440px) (1)](https://user-images.githubusercontent.com/81145387/128346853-91b16575-320f-427a-9c63-f52e5eff8952.jpg)
 <br>
 <br>
 <br>
