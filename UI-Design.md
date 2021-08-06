@@ -1,3 +1,4 @@
+> 🛠️ 사용한 툴 : figma, illustrator, photoshop  
 ## Landing Page
 ![Landing (1440px) (2)](https://user-images.githubusercontent.com/81145387/128458193-024d188d-17d4-4d25-bb01-4a20a1b7c150.jpg)
 <br>
