@@ -97,8 +97,8 @@ dev / feature-login-component
 dev / landing-page / feature-login-component
 
 # Module versions
-npm (v6.xx.x)
-node (v14.16.1)
+- npm (v6.xx.x)
+- node (v14.16.1)
 
 # 💻 Code Style
 
