@@ -11,4 +11,4 @@
 <br>
 <br>
 ## System Architecture
-![My First Board](https://user-images.githubusercontent.com/81145387/128138252-3fdb29e5-d0bf-4cd3-ac65-f3e64613d3f2.jpg)
+![Architecture](https://user-images.githubusercontent.com/75682050/128459937-b61f084d-239a-4b29-87be-92fed3ad89d9.jpg)
