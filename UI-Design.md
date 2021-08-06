@@ -1,67 +1,72 @@
 ## Landing Page
-![Landing (1440px) (1)](https://user-images.githubusercontent.com/81145387/128346853-91b16575-320f-427a-9c63-f52e5eff8952.jpg)
+![1_Landing (1440px)](https://user-images.githubusercontent.com/81145387/128438278-f7ed7a26-ebd9-4dbe-89b8-3bebfcb42ac5.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Article List Page
-![Article List (1440px) (1)](https://user-images.githubusercontent.com/81145387/128358465-5abfea83-46e0-4fdd-8955-82d5c0aee217.jpg)
+![2_Article List (1440px)](https://user-images.githubusercontent.com/81145387/128438284-7bb1010d-b891-4ca7-a861-115ffc21db0e.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Sign In Modal
-![SignIn (modal)](https://user-images.githubusercontent.com/81145387/128345737-bfe04583-3431-4c07-a4ad-f82d7823999e.jpg)
+![3_SignIn (modal)](https://user-images.githubusercontent.com/81145387/128438287-a5e1bc35-6de7-4d70-b2fd-f3d93b7385ee.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Sign Out Modal
-![SignOut (modal)](https://user-images.githubusercontent.com/81145387/128345808-4aa5395a-1731-474b-85d6-a858364aa677.jpg)
+![4_SignOut (modal)](https://user-images.githubusercontent.com/81145387/128438289-e6d5f56a-acfe-4ad4-abee-0eaa5bbb2061.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Sign Up Page
-![SignUp (1440px)](https://user-images.githubusercontent.com/81145387/128345861-58eca18a-8941-4823-98d1-3bd7fbdc1fcb.jpg)
+![5_SignUp (1440px)](https://user-images.githubusercontent.com/81145387/128438293-e0acccfb-4b55-414d-b906-61333d2fc236.jpg)
 <br>
 <br>
 <br>
 <br>
 ## My Page
-![MyPage (1440px)](https://user-images.githubusercontent.com/81145387/128345929-a696a81c-7a42-40cb-b18b-af296e2e1a38.jpg)
+![6_MyPage (1440px)](https://user-images.githubusercontent.com/81145387/128438327-f476822f-a37f-47d2-ae37-2dea3a117b05.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Article View Page
 #### After Signing In
-![Article View 1 (1440px)](https://user-images.githubusercontent.com/81145387/128346007-3b987b4b-3433-4447-89e9-5bfe63915ccb.jpg)
+![7_Article View 1 (1440px)](https://user-images.githubusercontent.com/81145387/128438330-3c34ce66-14a2-4529-bf8b-d2e8cb91caf0.jpg)
 <br>
 #### Before Siging In
-![Article View 2 (1440px)](https://user-images.githubusercontent.com/81145387/128346040-7bfba1b0-f434-4e05-b77f-380a3978403e.jpg)
+![8_Article View 1 (1440px)-1](https://user-images.githubusercontent.com/81145387/128438334-5f0e671f-9235-4edf-b2be-8d90965ed638.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Subscriptions Page
-![Subscriptions (modal)](https://user-images.githubusercontent.com/81145387/128346104-28c0d0c4-a088-44e3-b112-0cf0c5e569bf.jpg)
+![9_Subscriptions (modal)](https://user-images.githubusercontent.com/81145387/128438338-f90410a9-7f5c-459c-ab00-c01d8d0f18d6.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Visual Page (작업 중)
+![10_Visual (1440px)](https://user-images.githubusercontent.com/81145387/128438344-1082d079-e4ab-4cbc-a704-9a97a975fe37.jpg)
+<br>
+<br>
+<br>
+<br>
 ## Contributions Page
-![Contributions (1440px)](https://user-images.githubusercontent.com/81145387/128346147-87dd9558-57e1-484f-bdb6-eab2fea72b6e.jpg)
+![11_Contributions (1440px)](https://user-images.githubusercontent.com/81145387/128438352-d0def78b-635f-4b44-a636-f49d071b80c0.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Loading Page
-![Loading (1440px)](https://user-images.githubusercontent.com/81145387/128346302-def6361e-50c9-4f1e-9652-04484ae708ed.jpg)
+![12_Loading (1440px)](https://user-images.githubusercontent.com/81145387/128438362-3bd20672-5d31-490a-a46b-8ac7b9716917.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Error Page
-![Error (1440px)](https://user-images.githubusercontent.com/81145387/128346354-e911d2d4-62db-48f5-bc1f-bf97a3dcc65e.jpg)
+![13_Error (1440px)](https://user-images.githubusercontent.com/81145387/128438369-92be07b6-c56d-447b-a672-3ada7638f18b.jpg)
