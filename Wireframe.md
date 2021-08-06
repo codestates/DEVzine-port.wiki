@@ -1,3 +1,4 @@
+> 🛠️ 사용한 툴 : figma  
 ## Landing Page
 #### Before Interaction
 ![01_랜딩페이지 1 (1920px)](https://user-images.githubusercontent.com/81145387/128133588-4277d2a2-6b65-44c8-b893-739470550187.jpg)
