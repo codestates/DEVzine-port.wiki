@@ -50,7 +50,7 @@
 <br>
 <br>
 <br>
-## Visual Page (작업 중)
+## Visual Page
 ![10_Visual (1440px)](https://user-images.githubusercontent.com/81145387/128438344-1082d079-e4ab-4cbc-a704-9a97a975fe37.jpg)
 <br>
 <br>
