@@ -44,7 +44,7 @@ document 구조 :
     "contribution_date": <Date>
     "user_id": < ObjectId >, # user _id 참조
     "hit": < Integer >,
-    "status": <String> 
+    "status": < String > 
 # ['pending' (심사중), 'accepted' (심사 완료) , 'rejected' (반려, 실패) ] 
 }
 
