@@ -1,12 +1,12 @@
 > 🛠️ 사용한 툴 : Miro
 ## Client Side flow chart
-![FlowChart_FE](https://user-images.githubusercontent.com/81145387/128132743-a460ec7f-102d-41f2-9d98-9bc9ff118b1e.jpg)
+![FlowChart_FE](https://user-images.githubusercontent.com/75682050/128595908-91c1af6c-2b5e-4d44-8137-155b4878ea5a.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Server Side Flow Chart
-![FlowChart_BE](https://user-images.githubusercontent.com/81145387/128132480-62432f15-fc40-4fef-a733-e9a70fcec714.jpg) 
+![FlowChart_BE](https://user-images.githubusercontent.com/75682050/128595891-9527447d-af58-4be9-97a8-8f682779f1f3.jpg)
 <br>
 <br>
 <br>
