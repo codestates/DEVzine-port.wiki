@@ -24,7 +24,7 @@
 <br>
 <br>
 ## Sign Up Page
-![5_회원가입 (1920px)](https://user-images.githubusercontent.com/81145387/128658480-aa68b098-3547-497f-a793-6e4b2fae42bd.jpg)
+![회원가입 (1920px)](https://user-images.githubusercontent.com/81145387/128658936-d6f6a510-40c5-43a3-8041-09c331a7bcf8.jpg)
 <br>
 <br>
 <br>
