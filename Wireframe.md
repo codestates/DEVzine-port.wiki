@@ -1,83 +1,83 @@
 > 🛠️ 사용한 툴 : Figma  
 ## Landing Page
-![1_랜딩페이지 1 (1920px)](https://user-images.githubusercontent.com/81145387/128710946-2876ff4f-7fc5-4d0b-9618-53aa7228c4c0.jpg)
+![1_랜딩페이지 1 (1920px)](https://user-images.githubusercontent.com/81145387/128796787-0789248b-1ce6-48e0-95fd-2eba9eff94f1.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Article List Page
-![2_매거진 리스트 페이지 (1920px)](https://user-images.githubusercontent.com/81145387/128710952-a7e3f98f-48c9-4cf3-8522-361b741fed16.jpg)
+![2_매거진 리스트 페이지 (1920px)](https://user-images.githubusercontent.com/81145387/128796802-d9b4d810-54d4-4fed-b060-6157783f1e6d.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Sign In Modal
-![3_로그인-모달 (1920px)](https://user-images.githubusercontent.com/81145387/128710961-880b77d1-5d21-4d8c-a395-cb0d392826d9.jpg)
+![3_로그인-모달 (1920px)](https://user-images.githubusercontent.com/81145387/128796809-f126cce0-fe9d-4cc4-bb37-af8cc901e614.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Sign Out Modal
-![4_로그아웃 - 모달 (1920px)](https://user-images.githubusercontent.com/81145387/128710967-2004282e-7adf-452f-ad38-843bcb4297c6.jpg)
+![4_로그아웃 - 모달 (1920px)](https://user-images.githubusercontent.com/81145387/128796811-60a0cc86-8aac-4c1d-8789-2305595fecbe.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Sign Up Page
-![5_회원가입 (1920px)](https://user-images.githubusercontent.com/81145387/128710969-82a9093f-c92e-4ae7-94dd-a1919eae6c78.jpg)
+![5_회원가입 (1920px)](https://user-images.githubusercontent.com/81145387/128796813-ac50bb5d-d1d5-443a-955e-ef492e69f7ef.jpg)
 <br>
 <br>
 <br>
 <br>
 ## My Page
-![6_마이페이지 (1920px)](https://user-images.githubusercontent.com/81145387/128710972-0a854dcd-4ae9-41a7-a0ec-41b0f5fac091.jpg)
+![6_마이페이지 (1920px)](https://user-images.githubusercontent.com/81145387/128796816-196dcb50-9298-41c5-9f93-e05058d39d11.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Article View Page
 #### 일반 기사의 경우 비회원도 '전체 보기 버튼'을 통해 전체 글을 볼 수 있다. 
-![7_로그인 후, 메거진 보기 (1920px)](https://user-images.githubusercontent.com/81145387/128710976-7854f33c-a806-4c73-94b2-9e7b6389f9d1.jpg)
+![7_로그인 후, 메거진 보기 (1920px)](https://user-images.githubusercontent.com/81145387/128796819-e7d2a7eb-ee7f-4ebd-85ee-073db553a17e.jpg)
 <br>
 #### 추천글의 경우 비회원면 위의 기사처럼 '전체 글 보기'버튼이 나오고 클릭 시, 로그인창이 뜬다.
-![8_로그인 전, 매거진 보기 (1920px)](https://user-images.githubusercontent.com/81145387/128710978-37a4710b-15da-4502-bd4f-13f60fd94566.jpg)
+![8_로그인 전, 매거진 보기 (1920px)](https://user-images.githubusercontent.com/81145387/128796823-4266677c-5e26-4193-bb45-c00ebf55e868.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Subscriptions Page
 #### 비회원이면 회원가입을 유도한다.
-![9_구독 신청 페이지 (1920px)](https://user-images.githubusercontent.com/81145387/128710981-cdd19abe-798e-4b3f-86b7-aba3e15e1218.jpg)
+![9_구독 신청 페이지 (1920px)](https://user-images.githubusercontent.com/81145387/128796824-e39949a1-0e77-45c8-a889-134f6a73b6c6.jpg)
 <br>
 #### 회원이면 가입 이메일과 구독 이메일이 같다.
-![10_구독 신청 페이지 (1920px)-1](https://user-images.githubusercontent.com/81145387/128710982-56c6dc78-b0cd-4f28-9d1d-f8d712dd6ce3.jpg)
+![10_구독 신청 페이지 (1920px)-1](https://user-images.githubusercontent.com/81145387/128796826-def0284f-5276-4eca-8b89-819c94ecba06.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Visual Page
-![11_핵심 데이터 리스트 (1920px)](https://user-images.githubusercontent.com/81145387/128710984-2716e082-2db7-4a40-991f-6fba1195c366.jpg)
+![11_핵심 데이터 리스트 (1920px)](https://user-images.githubusercontent.com/81145387/128796827-3f6afc33-89bd-4e99-b80d-350fa148eb48.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Contributions Page
-![12_기고신청 페이지 (1920px)](https://user-images.githubusercontent.com/81145387/128710985-7ceba51d-f8d0-4656-9dd6-c65276026e75.jpg)
+![12_기고신청 페이지 (1920px)](https://user-images.githubusercontent.com/81145387/128796829-b584e3c8-b04e-42d6-b10f-e87f1e8f0852.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Contributions Update Page
-![13_기고신청 페이지 (1920px)-1](https://user-images.githubusercontent.com/81145387/128710987-f1971eb7-7af1-4d23-aedf-3ae6ed113ae0.jpg)
+![13_기고신청 페이지 (1920px)-1](https://user-images.githubusercontent.com/81145387/128796830-3f055550-8d6e-4770-b471-07ebd5489fc2.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Loading Page
-![14_로딩 (1920px)](https://user-images.githubusercontent.com/81145387/128710988-08b9f8d1-eb02-4276-81c4-fa3f893c2261.jpg)
+![14_로딩 (1920px)](https://user-images.githubusercontent.com/81145387/128796832-d57b76d3-261a-4a12-a04e-ecf1334a8992.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Error Page
-![15_오류 (1920px)](https://user-images.githubusercontent.com/81145387/128710991-307fe1d5-6636-40a8-b12a-68fd9c24f1aa.jpg)
+![15_오류 (1920px)](https://user-images.githubusercontent.com/81145387/128796834-c09f7d49-2378-440c-8fda-37609fc0e827.jpg)
