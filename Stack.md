@@ -17,16 +17,16 @@
 ---
 부가설명
 
-React : client
-Redux : 전역적으로 상태 관리를 하기 위한 모듈
-Sass :  간결하게 css 처리를 하기 위한 전처리기
-Threejs : 렌딩 페이지를 인터렉션하게 출력을 위한 모듈
+React : client  
+Redux : 전역적으로 상태 관리를 하기 위한 모듈  
+Sass :  간결하게 css 처리를 하기 위한 전처리기  
+Threejs : 렌딩 페이지를 인터렉션하게 출력을 위한 모듈  
 
-Express : server
-MongoDB / Mongoose : DB
-Passportjs : 로그인 인증 관련
-Redis : 응답 속도 개선을 위한 캐싱
-Nodemailer : 회원가입 인증 / 뉴스레터 발송을 위한 모듈
-Nodeschedule : 크롤링 자동화를 위한 스케줄 관련 모듈
-Cheerio : 기사 정보를 수집하기 위한 크롤링
+Express : server  
+MongoDB / Mongoose : DB  
+Passportjs : 로그인 인증 관련  
+Redis : 응답 속도 개선을 위한 캐싱  
+Nodemailer : 회원가입 인증 / 뉴스레터 발송을 위한 모듈  
+Nodeschedule : 크롤링 자동화를 위한 스케줄 관련 모듈  
+Cheerio : 기사 정보를 수집하기 위한 크롤링  
 
