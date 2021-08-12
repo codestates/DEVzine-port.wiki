@@ -2,7 +2,7 @@
 
 
 ## LOGO
-![Group 18](https://user-images.githubusercontent.com/81145387/129045723-b9146be5-b49b-49ea-bbf6-ec88519eb681.png)
+![Group 18 (2)](https://user-images.githubusercontent.com/81145387/129168380-75cceda2-1f1a-41f0-87c6-da336ecf41fa.png)
 
 
 ## About
