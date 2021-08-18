@@ -1,12 +1,12 @@
 > 🛠️ 사용한 툴 : Figma  
 ## Landing Page
-![1_랜딩페이지 1 (1920px)](https://user-images.githubusercontent.com/81145387/128796787-0789248b-1ce6-48e0-95fd-2eba9eff94f1.jpg)
+![랜딩페이지 1 (1920px)](https://user-images.githubusercontent.com/81145387/129820879-4318db2e-cda2-4db5-8011-7aa5d07166c6.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Article List Page
-![2_매거진 리스트 페이지 (1920px)](https://user-images.githubusercontent.com/81145387/128796802-d9b4d810-54d4-4fed-b060-6157783f1e6d.jpg)
+![매거진 리스트 페이지 (1920px)](https://user-images.githubusercontent.com/81145387/129820481-9b8f06ec-47b4-46ca-a664-b0fb3e9af4d1.jpg)
 <br>
 <br>
 <br>
@@ -92,7 +92,7 @@
 <br>
 <br>
 ## Admin List Page
-![17_관리자페이지 (1920px)](https://user-images.githubusercontent.com/81145387/129667196-3bf49766-a9ab-487a-8996-e2880e860e63.jpg)
+![관리자페이지 (1920px)](https://user-images.githubusercontent.com/81145387/129820485-8f4b59b5-b3de-495f-b8a4-f16812081a1a.jpg)
 <br>
 <br>
 <br>
