@@ -102,7 +102,18 @@ dev / landing-page / feature-login-component
 
 # 💻 Code Style
 
-https://github.com/naver/eslint-config-naver/blob/master/STYLE_GUIDE.md
+Prettier
+```js
+{
+  "tabWidth": 2,
+  "endOfLine": "lf",
+  "arrowParens": "avoid",
+  "singleQuote": true,
+  "semi": true,
+  "trailingComma": "all",
+  "printWidth": 80
+}
+```
 
 # 📂 File Structure
 
