@@ -3,6 +3,7 @@
 - Redux
 - Sass
 - Threejs
+- ApexChart
 
 # BackEnd
 - Express
