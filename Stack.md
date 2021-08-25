@@ -16,7 +16,7 @@
 - Cheerio
 
 ---
-부가설명
+> 부가설명
 
 React : client  
 Redux : 전역적으로 상태 관리를 하기 위한 모듈  
