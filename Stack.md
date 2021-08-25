@@ -21,7 +21,7 @@
 React : client  
 Redux : 전역적으로 상태 관리를 하기 위한 모듈  
 Sass :  간결하게 css 처리를 하기 위한 전처리기  
-Threejs : 웹페이지에 3D 객체를 쉽게 렌더링 할 수 있게 하는 모듈
+Threejs : 웹페이지에 3D 객체를 쉽게 렌더링 할 수 있게 하는 모듈  
 ApexChart: 사용자와 상호작용이 가능한 chart를 생성하게 해주는 모듈
 
 Express : server  
