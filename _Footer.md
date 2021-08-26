@@ -1,1 +1,0 @@
-<span style="color:#ffdd14; font-size:30px; font-weight:bolder">D</span>
