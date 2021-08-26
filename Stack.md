@@ -20,6 +20,13 @@
 - Passportjs
 - Redis
 
+# Deploy
+- EC2
+- S3
+- CodePipeline
+- Route 53
+- CloudFront
+
 ---
 > 부가설명
 ApexChart: 사용자와 상호작용이 가능한 chart를 생성하게 해주는 모듈
