@@ -7,4 +7,4 @@
 
 ## About
 
-개발하는 당신을 위한 얕고 넓은 지식, DEVzine:port 입니다.
+IT 트렌드를 찾는 당신을 위한 매거진, DEVzine
