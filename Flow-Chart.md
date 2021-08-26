@@ -7,6 +7,8 @@
 <br>
 ## Server Side Flow Chart
 ![DEVZINE flowchart (2)](https://user-images.githubusercontent.com/81145387/130910925-fbeb4009-2c2f-4da0-9082-ae0b2bc1b666.jpg)
+<br>
+### Server-Cache Flow Chart
 ![redis-cache](https://user-images.githubusercontent.com/75682050/130913260-fe0866a5-97fb-4b6b-9f0f-79d42043e80d.jpg)
 <br>
 <br>
