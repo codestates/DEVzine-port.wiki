@@ -99,3 +99,9 @@
 <br>
 ## Admin View Page
 ![18_관리자페이지 (1920px)-1](https://user-images.githubusercontent.com/81145387/129667198-1752a208-2760-485e-b3a4-98d862ea0647.jpg)
+<br>
+<br>
+<br>
+<br>
+## Subscription Email
+![무제](https://user-images.githubusercontent.com/81145387/130883412-07b42502-07c8-40fa-95d7-5e9c7a8e0d49.jpg)
