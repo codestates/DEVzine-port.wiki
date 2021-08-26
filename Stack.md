@@ -21,11 +21,11 @@
 - Redis
 
 # Deploy
-- EC2
-- S3
-- CodePipeline
-- Route 53
 - CloudFront
+- CodePipeline
+- EC2
+- Route 53
+- S3
 
 ---
 > 부가설명
