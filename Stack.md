@@ -1,19 +1,24 @@
 # FrontEnd
-- React
-- Redux
+- ApexChart
+- HTML 
+- Javascript
 - Sass
 - Threejs
-- ApexChart
+- React
+- Redux
 
 # BackEnd
-- Express
+- Cheerio
+- EJS
+- Expressjs
+- JWT
+- Nodejs 
+- Nodemailer
+- Nodeschedule
 - MongoDB
 - Mongoose
 - Passportjs
 - Redis
-- Nodemailer
-- Nodeschedule
-- Cheerio
 
 ---
 > 부가설명
