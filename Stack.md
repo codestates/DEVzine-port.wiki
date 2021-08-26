@@ -2,7 +2,7 @@
 - ApexChart
 - HTML 
 - Javascript
-- Sass
+- SCSS
 - Threejs
 - React
 - Redux
