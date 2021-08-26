@@ -43,4 +43,4 @@ Nodemailer : 회원가입 인증 / 뉴스레터 발송을 위한 모듈
 Nodeschedule : 크롤링 자동화를 위한 스케줄 관련 모듈  
 Cheerio : 기사 정보를 수집하기 위한 크롤링  
 
-https://user-images.githubusercontent.com/78008369/130915153-e1e942ad-d894-44ff-bde2-46aa5aa82e13.jpg
+![](https://user-images.githubusercontent.com/78008369/130915153-e1e942ad-d894-44ff-bde2-46aa5aa82e13.jpg)
