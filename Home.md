@@ -7,7 +7,7 @@
 
 ## About
 
-IT 트렌드를 찾는 당신을 위한 매거진, DEVzine
+IT 트렌드를 찾는 당신을 위한 매거진, DEVzine  
 Magazine for you looking for IT trends, DEVzine
 
 ## Feature
