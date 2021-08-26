@@ -225,7 +225,7 @@
 ## JongAh
 * **Role**: Team Member
 * **Position**: FE(Front-End)
-* **Stack**:  
+* **Stack**: JavaScript, React, Redux, Sass, Three.js, Figma
 <details>
 <summary>👩‍💻 Contribution</summary>
 
@@ -294,7 +294,7 @@
 ## SeongHyeon
 * **Role**: Team Member
 * **Position**: FE(Front-End)
-* **Stack**: 
+* **Stack**: JavaScript, React, Redux, Sass, Three.js
 <details>
 <summary>👨‍💻 Contribution</summary>
 
