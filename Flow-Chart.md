@@ -1,15 +1,15 @@
 > 🛠️ 사용한 툴 : Miro
 ## Client Side flow chart
-![FlowChart_FE](https://user-images.githubusercontent.com/75682050/128595908-91c1af6c-2b5e-4d44-8137-155b4878ea5a.jpg)
+![DEVZINE flowchart (1)](https://user-images.githubusercontent.com/81145387/130910713-1876aef4-4f35-47ea-8703-4edc5778d80f.jpg)
 <br>
 <br>
 <br>
 <br>
 ## Server Side Flow Chart
-![FlowChart_BE](https://user-images.githubusercontent.com/75682050/128595891-9527447d-af58-4be9-97a8-8f682779f1f3.jpg)
+![DEVZINE flowchart (2)](https://user-images.githubusercontent.com/81145387/130910925-fbeb4009-2c2f-4da0-9082-ae0b2bc1b666.jpg)
 <br>
 <br>
 <br>
 <br>
 ## System Architecture
-![Architecture](https://user-images.githubusercontent.com/75682050/128459937-b61f084d-239a-4b29-87be-92fed3ad89d9.jpg)
+![DEVZINE flowchart (3)](https://user-images.githubusercontent.com/81145387/130911258-e46f5b97-59e1-472a-9182-feedddf81c1f.jpg)
