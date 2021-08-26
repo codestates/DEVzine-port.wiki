@@ -36,12 +36,15 @@ collection : contributions
 document 구조 :
 {
     "_id": < ObjectId > ,
-    "contibution_id": < Integer > 
-    "contibution_keyword": < String >		
+    "contibution_id": < Integer > ,
+    "contibution_keyword": < String >,		
     "contribution_title": < String >,
     "contribution_url": < String > , # devzine-port.com 으로 라우팅 되는 url
     "contribution_content" : <String>,
-    "contribution_date": <Date>
+    "contribution_date": <Date>,
+    "temp_keyword": < String >,		
+    "temp_title": < String >,
+    "contribution_content" : <String>,
     "user_id": < ObjectId >, # user _id 참조
     "hit": < Integer >,
     "status": < String > 
