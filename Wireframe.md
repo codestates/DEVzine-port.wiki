@@ -104,4 +104,4 @@
 <br>
 <br>
 ## Subscription Email
-<img width="291" alt="Screen Shot 2021-08-26 at 16 08 49" src="https://user-images.githubusercontent.com/75682050/130917580-324b7e91-c28a-47f1-b8b1-57399bd96831.png">
+<img width="350" alt="Screen Shot 2021-08-26 at 16 08 49" src="https://user-images.githubusercontent.com/75682050/130917580-324b7e91-c28a-47f1-b8b1-57399bd96831.png">
