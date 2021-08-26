@@ -309,6 +309,7 @@
     + implement chart of visual page and scroll reveal effect
     + data를 DB로부터 받아와 data 변동 시 chart가 유동적으로 변할 수 있도록 axios 요청 결과 값 반영
     + scroll reveal 효과를 적용
+    + 반응형 구현
 + **Implement SignIn Modal**
     + header에서 로그인 버튼을 누르면 모달창이 뜨게 구현
     + 이메일, 비밀번호 input
