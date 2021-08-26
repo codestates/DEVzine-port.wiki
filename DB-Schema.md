@@ -1,19 +1,17 @@
 # MongoDB
 ## Models
 ```shell
-database (instance) : devzin
-
 collection : articles
 document 구조 : 
 {
     "_id": < ObjectId > ,
-    "article_id": <Integer>,
+		"article_id": <Integer>,
     "article_title": < String > ,
     "article_content": < String > ,
-    "article_date": < Date > ,
+		"article_date": < Date > ,
     "article_keyword": < String > ,
-    "article_url": < String > ,
-    "article_publisher": < String >
+		"article_url": < String > ,
+		"article_publisher": < String >
     "hit": < Integer >
 }
 
@@ -23,48 +21,77 @@ document 구조 :
     "_id": < ObjectId > ,
     "user_email": < String > ,
     "user_password": < String > ,
-    "user_name": < String > ,
+		"user_name": < String > ,
     "user_gender": < String > ,
-    "user_age": < Integer > ,
-    "user_position": < String >,
-    "user_language": < Array >,
+    "user_age": < String > ,
+		"user_position": <String>,
+		"user_language": <Array>,
     "subscribed": < Boolean >,
-    "contribution_id": < Array > # 배열 내 contribution _id 참조
+		"contribution_id": < Array > # contribution_id 참조
 }
 
 collection : contributions
 document 구조 :
 {
     "_id": < ObjectId > ,
-    "contibution_id": < Integer > ,
-    "contibution_keyword": < String >,		
-    "contribution_title": < String >,
+		"contibution_id": < Integer >,
+		"contibution_keyword": < String >,
+		"contribution_title": < String >,
     "contribution_url": < String > , # devzine-port.com 으로 라우팅 되는 url
-    "contribution_content" : <String>,
-    "contribution_date": <Date>,
-    "temp_keyword": < String >,		
-    "temp_title": < String >,
-    "contribution_content" : <String>,
-    "user_id": < ObjectId >, # user _id 참조
-    "hit": < Integer >,
-    "status": < String > 
-# ['pending' (심사중), 'accepted' (심사 완료) , 'rejected' (반려, 실패) ] 
+		"contribution_content" : <String>,
+		"temp_keyword": < String >
+		"temp_title": < String >,
+		"temp_content" : <String>,
+		"status": <Integer> # 상태 코드
+		"user_email": < String >, # user_email 참조
+		"hit": < Integer >,
+		"subscribed": <Boolean> 
 }
 
 collection : subscribers
 document 구조 : 
 {
-    "_id": < ObjectId > ,
-    "subscriber_email": < String > 
+		"_id": < ObjectId > ,
+		"subscriber_email": < String > 
 }
 
-collection : emails 
+collection : newsletters 
 document 구조 : 
 {
-    "_id": < ObjectId > ,
-    "email_date": < Date >,
-    "email_content": < String >
-    "email_total_recipients": < Integer >
+		"_id": < ObjectId > ,
+		"newsletter_date": < Date >,
+		"newsletter_content": < String >
+		"newsletter_total_recipients": < Integer >
+}
+
+collection : subscribers
+document 구조 : 
+{
+		"_id": < ObjectId > ,
+		"subscriber_email": < String > 
+}
+
+collection : verifiedemails
+document 구조 : 
+{
+		"_id": < ObjectId > ,
+		"temp_email": < String > 
+}
+
+collection : admins
+document 구조 : 
+{
+		"_id": < ObjectId > ,
+		"admin_id": < String >,
+		"admin_password": < String >,
+}
+
+collection : stats
+document 구조 : 
+{
+		"_id": < ObjectId > ,
+		"stat_datetime": < Date >,
+		"stat_content": < Object >,
 }
 ```
 
