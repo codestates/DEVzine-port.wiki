@@ -256,26 +256,39 @@
     + formdata 구성
     + axios로 post요청하게 만들기
 + **Contributions Update Page 구현**
-    + 기존 기고 글의 정보를 get 요청하고 받은 data를 화면에 render 
+    + 기존 기고 글의 정보를 받아와서 화면에 render
+    + 수정한 기고 글의 정보를 post요청
+    + ...
+    + header, footer 적용
+    + 반응형 구현
 + **Admin Page 구현**
-    + 
-+ ****
-    + 
-+ ****
-    + 
-+ ****
-    + 
-+ ****
-    + 
-+ ****
-    + 
-+ ****
-    + 
-+ ****
-    + 
-+ ****
-    + 
-
+    + 사용자의 기고 요청, 수정 요청, 삭제 요청을 승인/반려 할 수 있는 기능 구현
+    + 승인된 글과 요청 중인 글을 구분하여 render 할 수 있게 구현
+    + ...
+    + header, footer 적용
+    + 반응형 구현
++ **Subscribe Page 구현**
+    + 비회원의 경우에 이메일을 입력 받아 구독신청 할 수 있게 구현
+    + 회원일 경우 구독하기 버튼을 누르면 로그인한 메일로 구독할 수 있게 구현
+    + 이미 구독한 경우 추가로 구독할 수 없게 구현
+    + header, footer 적용
+    + 반응형 구현
++ **Header 구현**
+    + 매 페이지마다 고정 위치, 어느 창에서든 기능 가능하게 구현
+    + 뉴스 갱신이 매일 am 7시에 이뤄짐으로 그에 맞춰 시간을 보여줌
+    + 로그인 여부에 따라 문구 버튼 '여러분께' or 'OOO님께'
+    + 로고를 누를 시 landing page로 이동
+    + 로그인/로그아웃을 누를 시 관련 모달창으로 뜸
+    + 구독 버튼을 누를 시 구독 페이지로 이동
+    + header, footer 적용
+    + 반응형 구현
++ **Footer 구현**
+    + 매 페이지마다 고정 위치, 어느창에서든 기능 가능하게 구현
+    + 좌측엔 팀 정보를 입력
+    + 우측엔 '기고 신청'과 '핵심 데이터 보기' 버튼이 있음
+    + 기고 신청, 핵심 데이터 보기 버튼을 누를 시 관련 페이지으로 이동
+    + header, footer 적용
+    + 반응형 구현
 </details>
 
 ## SeongHyeon
@@ -290,6 +303,8 @@
     + scroll 값에 따른 Three.js의 카메라 객체 position 조작
     + smooth scroll 구현
     + mesh에 click event 발생 시 react-spring으로 animation 처리
++ **Implement touch event function in landing page**
+    + 스마트폰에서 사용자가 touch로 Three.js의 카메라 객체 position을 조작할 수 있게 구현
 + **Implement visual page with animating chart**
     + implement chart of visual page and scroll reveal effect
     + data를 DB로부터 받아와 data 변동 시 chart가 유동적으로 변할 수 있도록 axios 요청 결과 값 반영
@@ -329,17 +344,5 @@
     + 로그인 전이라면 로그인/회원가입 버튼을 클릭하면 로그인 모달창 뜸
     + 로그인 후라면 전체 게시글 보기 버튼을 클릭하면 해당 게시글 링크로 이동하고 기고글은 전체를 보여주기
     + 반응형 구현
-+ ****
-    + 
-+ ****
-    + 
-+ ****
-    + 
-+ ****
-    + 
-+ ****
-    + 
-+ ****
-    + 
 
 </details>
