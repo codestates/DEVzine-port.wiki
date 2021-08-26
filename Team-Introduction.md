@@ -225,7 +225,7 @@
 ## JongAh
 * **Role**: Team Member
 * **Position**: FE(Front-End)
-* **Stack**: JavaScript, React, Redux, Sass, Three.js, Figma
+* **Stack**: JavaScript, React, Redux, Sass, Figma
 <details>
 <summary>👩‍💻 Contribution</summary>
 
