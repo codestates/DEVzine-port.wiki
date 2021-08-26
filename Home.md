@@ -8,6 +8,7 @@
 ## About
 
 IT 트렌드를 찾는 당신을 위한 매거진, DEVzine
+Magazine for you looking for IT trends, DEVzine
 
 ## Feature
 - 매일 아침에 추가되는 최신 IT 뉴스를 볼 수 있습니다.  
