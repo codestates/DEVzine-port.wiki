@@ -229,8 +229,52 @@
 <details>
 <summary>👩‍💻 Contribution</summary>
 
-+ **Action**
-    + Action
++ **UI 디자인(데스크탑/태블릿/모바일)**
+    + UI디자인 (데스트탑) - 총 14개 page 제작
+    + UI디자인 (태블릿) - 총 14개 page 제작
+    + UI디자인 (모바일) - 총 14개 page 제작
++ **Landing Page 구현**
+    + 인터렉션 적용 및 서비스 기능 설명
+    + 구현된 인터렉션 적용 및 인터렉션 완료 후 화면 구현
+    + 스크롤에 따라 핵심기능설명 이미지가 보임
+    + 회원 수 0에서부터 시작하여 전체수가 보이게 인터렉션 적용
+    + 버튼에 알맞은 링크 이동
+    + header, footer 적용
+    + 반응형 구현
++ **Article List Page 구현**
+    + data를 DB에서 받아와 적용
+    + 최신순, 조회순으로 12개 기사글 정렬 (default 최신순)
+    + 기사 마우스오버 시, 기사글 색 변화
+    + 기사 클릭 시, 해당 기사 보기 페이지로 이동
+    + 더보기 버튼 누르면 12개씩 기사글 추가
+    + header, footer 적용
+    + 반응형 구현
++ **Contributions Page 구현**
+    + 기고자로부터 기고하고자 하는 글의 제목, 미리보기 내용, 기고 글의 url, 기고 글의 keyword를 입력받아서 post요청
+    + input태그 생성
+    + 필수 정보를 입력 받아서 state로 저장
+    + formdata 구성
+    + axios로 post요청하게 만들기
++ **Contributions Update Page 구현**
+    + 기존 기고 글의 정보를 get 요청하고 받은 data를 화면에 render 
++ **Admin Page 구현**
+    + 
++ ****
+    + 
++ ****
+    + 
++ ****
+    + 
++ ****
+    + 
++ ****
+    + 
++ ****
+    + 
++ ****
+    + 
++ ****
+    + 
 
 </details>
 
@@ -241,7 +285,61 @@
 <details>
 <summary>👨‍💻 Contribution</summary>
 
-+ **Action**
-    + Action
++ **Implement landing page interaction with animation**
+    + implement landing page interaction with Three.js
+    + scroll 값에 따른 Three.js의 카메라 객체 position 조작
+    + smooth scroll 구현
+    + mesh에 click event 발생 시 react-spring으로 animation 처리
++ **Implement visual page with animating chart**
+    + implement chart of visual page and scroll reveal effect
+    + data를 DB로부터 받아와 data 변동 시 chart가 유동적으로 변할 수 있도록 axios 요청 결과 값 반영
+    + scroll reveal 효과를 적용
++ **Implement SignIn Modal**
+    + header에서 로그인 버튼을 누르면 모달창이 뜨게 구현
+    + 이메일, 비밀번호 input
+    + 로그인 버튼을 누르면 작성된 이메일, 비밀번호 post 요청
+    + 로그인 버튼 구현
+    + 반응형 구현
++ **Implement Admin SignIn Modal**
+    + Footer에서 관리자 로그인 버튼을 누르면 모달창이 뜨게 구현
+    + 이메일, 비밀번호 input
+    + 로그인 버튼을 누르면 작성된 이메일, 비밀번호 post 요청
+    + 반응형 구현
++ **Implement SignUp Page**
+    + 입력받은 사용자 정보를 유효성 검사 및 Post 요청
+    + 필수로 이메일, 비밀번호, 비밀번호 확인, 닉네임을 입력하게 함
+    + 옵션으로 성별, 나이, 직무(단일선택), 언어(중복선택)을 입력하게 함
+    + 유효성을 검사하여 제대로 작성되지 않을 시, 다시 작성하게 함
+    + 회원가입 버튼을 누르면 작성된 내용을 post 요청
+    + 반응형 구현
++ **Implement MyPage**
+    + 입력받은 사용자 정보를 가져오고, 수정하여 전달
+    + 기존에 작성된 회원정보를 get 요청
+    + 수정된 내용을 patch 요청
+    + 로그인이 됐을 때만 마이페이지에 들어올 수 있음
+    + 이메일 정보는 수정되지 않으며 그 외 정보는 수정 가능 (회원가입에서 기입한 정보)
+    + 구독여부와 게시여부를 마이페이지에서 확인 가능
+    + 구독취소 가능
+    + 자신의 신청한 기고글과 게시 여부를 확인 가능함 (대기, 승인, 거절)
+    + 반응형 구현
++ **Implement ArticleView Page**
+    + useParams로 열람하기 원하는 카테고리 및 컨텐츠 ID를 axios get 요청에 반영하여 다양한 카테고리를 하나의 component 안에서 볼 수 있게 구현
+    + 개별 기사, 기고 글의 정보 get 요청
+    + 리스트 버튼을 누르면 Article List Page로 이동
+    + 로그인 전이라면 로그인/회원가입 버튼을 클릭하면 로그인 모달창 뜸
+    + 로그인 후라면 전체 게시글 보기 버튼을 클릭하면 해당 게시글 링크로 이동하고 기고글은 전체를 보여주기
+    + 반응형 구현
++ ****
+    + 
++ ****
+    + 
++ ****
+    + 
++ ****
+    + 
++ ****
+    + 
++ ****
+    + 
 
 </details>
