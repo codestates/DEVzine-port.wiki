@@ -281,7 +281,7 @@
     + 비회원일 경우 '여러분께', 회원일 경우 '${username}께'
     + 일요일 아닐 경우 '새로운 소식을 만들기까지 남은 시간', 일요일일 경우 '전달할 새로운 소식을 차곡차곡 모으는 중입니다'
     + 관리자 & 일요일 아닐 경우 '새로운 소식을 만들기까지 남은 시간', 관리자 & 일요일일 경우 '일요일엔 본능적으로 쉬고, 그 외에는 이성적으로 업무합니다'
-+ **loading/error page 구현**
++ **Loading/Error page 구현**
     + (loading) 랜딩, 기사 리스트, 기고글 리스트, 핵심 데이터 페이지 전에 1.5초간 로딩을 넣음
     + suspense, lazy 활용
     + animation 효과 활용 (그라데이션 색 변화)
@@ -289,7 +289,7 @@
     + (error) 잘못된 링크 입력하거나 잘못된 기사, 기고글 보기 페이지로 갔을 경우 3.5초간 나옴
     + setTimout을 활용
     + 3초에서 -1초씩 줄어들고, 0초가 되었을 경우 랜딩으로 이동
-+ **console, Auth, custromAxios, ejs 이메일 CSS 구현**
++ **Console, Auth, CustromAxios, Ejs 이메일 CSS 구현**
     + (console) index.html script 활용 200ok만의 console 정보를 확인 할 수 있음
     + (Auth) 각 페이지의 로그인 여부와 회원/관리자 여부를 확인할 수 있게 함
     + (customAxios) axios 모듈화함으로 반복적인 코드를 줄임
