@@ -15,4 +15,4 @@
 <br>
 <br>
 ## System Architecture
-![DEVZINE flowchart (3)](https://user-images.githubusercontent.com/40759230/130934752-154344af-ad02-4afb-b2e2-4736b1997b3f.png)
+![Screenshot from 2021-08-27 10-20-04](https://user-images.githubusercontent.com/81145387/131070835-62354028-d2f7-4a49-bc1b-87f835dd7df2.png)
