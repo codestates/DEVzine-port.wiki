@@ -287,7 +287,7 @@
     + animation 효과 활용 (그라데이션 색 변화)
     + viewport에 맞춰 사이즈 조절
     + (error) 잘못된 링크 입력하거나 잘못된 기사, 기고글 보기 페이지로 갔을 경우 3.5초간 나옴
-    + setTimout을 활용
+    + setTimeout을 활용
     + 3초에서 -1초씩 줄어들고, 0초가 되었을 경우 랜딩으로 이동
 + **Console, Auth, CustromAxios, Ejs 이메일 CSS 구현**
     + (console) index.html script 활용 200ok만의 console 정보를 확인 할 수 있음
