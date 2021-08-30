@@ -11,16 +11,16 @@ IT 트렌드를 찾는 당신을 위한 매거진, DEVzine
 Magazine for you looking for IT trends, DEVzine
 
 ## Feature
-- 매일 아침에 추가되는 최신 IT 뉴스를 볼 수 있습니다.
+- 매일 아침에 추가되는 최신 IT 뉴스를 볼 수 있습니다.  
 Read the latest IT news, updated every morning.
 
-- 구독 신청을 하여 이메일로 받아볼 수 있습니다.
+- 구독 신청을 하여 이메일로 받아볼 수 있습니다.  
 Subscribe and receive our contents via email.
 
-- DEVzine에 기고하여 당신만의 IT 글을 사람들과 공유할 수 있습니다.
+- DEVzine에 기고하여 당신만의 IT 글을 사람들과 공유할 수 있습니다.  
 Contribute to DEVzine by sharing your IT knowledge with others.
 
-- 차트를 통해 IT 키워드와 이용자들의 통계를 시각적으로 확인할 수 있습니다.
+- 차트를 통해 IT 키워드와 이용자들의 통계를 시각적으로 확인할 수 있습니다.  
 Enjoy the visuals page containing statistics of DEVzine's main IT keywords and user data.
 
 ## Browsers Support
