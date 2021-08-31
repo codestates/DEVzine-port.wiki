@@ -249,11 +249,16 @@
 <details>
 <summary>👩‍💻 Contribution</summary>
 
++ **Common**
+    + 아이디어 선정 및 선정된 아이템에 대한 개발 컨셉 설정
+    + FrontEnd SR 정리
+    + Miro를 이용한 Client SIde Flow chart, System Architecture 작성
+    + 팀 발표 PPT 제작
 + **Wireframe/UI Design 제작**
     + Figma, photoshop, Illustrator, freepick을 활용하여 Wireframe 및 UI Design(desktop) 제작
     + Wireframe - 18 page 제작
     + UI Design(desktop) - 13개 page 제작
-+ **SCSS/Redux 셋팅**
++ **SCSS/Redux/React-router-dom/Prettier/Eslintrc 셋팅**
     + SCSS의 variables, loop, mixin, placeholder를 활용하여 반복적으로 사용되는 CSS만들고 반응형을 구현
     + styles 폴더 안에 기능에 따라 base, constants, layout, mixins, modules로 폴더 분리
     + 편리한 수정을 위해 페이지마다의 SCSS은 components 폴더 안 해당 페이지 폴더 안에 저장 
