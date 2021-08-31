@@ -41,7 +41,7 @@
 ## Haeun
 * **Role**: Team Member
 * **Position**: BE(Back-End)
-* **Stack**: Nodejs, Cheerio, Express, Mongoose, MongoDB, Node-schedule, Redis 
+* **Stack**: Nodejs, Cheerio, Express, Mongoose, MongoDB, Node-schedule, Redis, Passport 
 <details>
 <summary>👩‍💻 Contribution</summary>
 
@@ -56,7 +56,17 @@
     - 전체 Controllers & Routers 설치 
     - 로컬, 배포 서버와 DB 연결
 - **Admin**
-    - 전체 승인 기고글 조회 
+    - 전체 승인 기고글 조회 (및 관련 함수 구현)
+    - 관리자 권한 생성 (Passport)
+        - Admin config 생성
+        - 관리자 권한 확인 함수 생성
+        - 관리자 토큰 유효성 검사 함수 생성
+        - Admin 용 Local, JWT Strategy 구현
+    - 관리자 로그인 기능 구현 (관리자 권한 확인 후 토큰 발급) 
+    - 관리자 로그아웃 기능 구현 (토큰 삭제) 
+    - 유저의 기고글 요청사항 (게시, 수정, 삭제) 승인/삭제 기능 구현 
+        - 기고글 Status Code 확인 후 승인 또는 삭제 여부에 맞춰 변환 
+    - 유저가 수정 요청한 기고글 내용 확인하는 개별 기고글 view 기능 구현  
 - **Cache**
     - Redis 인스턴스 생성 및 서버 연결
     - Caching 설계도 작성
