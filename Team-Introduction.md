@@ -159,7 +159,7 @@
 <summary>👨‍💻 Contribution </summary>
 
 ### Common
-- GitHub READEME.MD 작성
+- GitHub README.MD 작성
 - wiki 정리
 - BackEnd 기능 Flowchart 작성
 - 팀 발표 시연 영상
