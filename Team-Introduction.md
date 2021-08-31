@@ -45,16 +45,16 @@
 <details>
 <summary>👩‍💻 Contribution</summary>
 
-+ **Common** 
+### **Common** 
     + API 문서 작성
     + BackEnd SR 정리
     + BackEnd 기능 Flowchart 작성 
     + 팀 발표 Script 작성 
-+ <summary>**Server**</summary>
-    + 회원 혹은 구독자 수 정보 전송
-    + GET '/'
-+ **DB Setting**
-    + mongoDB 설치 
+### **Server**
+    + API 문서 작성
++ **DB**
+    + MongoDB, Mongoose 설치 
+    + API 문서 작성
     + DB 연결
     + 데이터 모델 정의
 + **Deploy Test**
