@@ -41,7 +41,7 @@
 ## Haeun
 * **Role**: Team Member
 * **Position**: BE(Back-End)
-* **Stack**: Nodejs, Cheerio, Express, Mongoose, MongoDB, Node-schedule, Redis, Passport 
+* **Stack**: Nodejs, Cheerio, Express, Mongoose, MongoDB, MongoDB Atlas, Node-schedule, Redis, Passport
 <details>
 <summary>👩‍💻 Contribution</summary>
 
