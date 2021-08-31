@@ -41,11 +41,16 @@
 ## Haeun
 * **Role**: Team Member
 * **Position**: BE(Back-End)
-* **Stack**: 
+* **Stack**: Nodejs, Cheerio, Express, Mongoose, MongoDB, Node-schedule, Redis 
 <details>
 <summary>👩‍💻 Contribution</summary>
 
-+ **전체 회원 수 조회**
++ ** Common ** 
+    + API 문서 작성
+    + BackEnd SR 정리
+    + BackEnd 기능 Flowchart 작성 
+    + 팀 발표 Script 작성 
++ **Server**
     + 회원 혹은 구독자 수 정보 전송
     + GET '/'
 + **DB Setting**
