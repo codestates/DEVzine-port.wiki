@@ -71,6 +71,8 @@
 - **Cache**
     - Redis 인스턴스 생성 및 서버 연결
     - Caching 설계도 작성
+    - 메모리 policy 설정 
+    - 유효시간 12/24시간 설정
     - Articles Cache
         - 캐싱을 위한 최근 2주 기사 데이터 조회 함수 구현
         - 기존 캐시 삭제 이후 신규 캐시 등록 함수 구현
@@ -122,9 +124,11 @@
     - 이미 구독한 회원의 구독해지 기능 구현 
     - 구독 해지하기 클라이언트 컴포넌트 추가 
 - **Users**
+    - passport 객체, 토큰 payload 설정 (user id, email, subscription 데이터 포함)
     - 회원탈퇴 시 등록된 기고자명 'anonymous' 로 변경
 - **Visual**
     - 통계 데이터 캐싱 여부 확인하는 미들웨어 구현
+    - 그래프 x/y 축 수정 
     - Articles 통계 
         - 전체 기간 기사 조회수 TOP 5         
         - 당일 수집된 기사 키워드 TOP 5
@@ -149,6 +153,9 @@
     - Newsletter 3 개
     - Subscribers 4 개
     - Users 64 개
+- ExpiresIn 설정 
+    - 모든 기사 6개월 이후 자동 삭제 설정
+    - 삭제된 기고글 한 달 이후 자동 삭제 설정 
 
 </details>
 
