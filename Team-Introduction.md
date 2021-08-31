@@ -164,6 +164,7 @@
 - BackEnd 기능 Flowchart 작성
 - 팀 발표 시연 영상
 - 이용 약관 작성
+- discord PR webhook 설정
 
 ### Deploy
 - EC2 / S3 설정
