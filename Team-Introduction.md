@@ -154,92 +154,60 @@
 ## HyoSeung
 * **Role**: Team Leader
 * **Position**: BE(Back-End)
-* **Stack**: 
+* **Stack**: Nodejs, ejs, Express, Node-schedule, Nodemailer, Passport, JWT, AWS(CodePipeline, CloudFront, CodeDeploy, CodeBuild)
 <details>
 <summary>👨‍💻 Contribution </summary>
 
-+ **전체 회원 수 조회**
-    + 회원 혹은 구독자 수 정보 전송
-    + GET '/'
-+ **DB Setting**
-    + mongoDB 설치 
-    + DB 연결
-    + 데이터 모델 정의
-+ **Deploy Test**
-    + 배포 된 클라이언트 / 서버 / DB 연결 확인
-    + 클라이언트에서 서버에 요청을 보내면 DB에서 받아온 정보를 반환하는 메시지 클라이언트에서 확인
-+ **서버 및 클라이언트 https 배포 완료***
-    + s3, ec2 설치
-    + 파이프라인 생성
-    + 도메인 구매 및 인증서 발급
-    + https 연결 확인
-+ **뉴스 목록 조회**
-    + 뉴스 최신 순으로 12개 조회
-    + get '/articlelist'
-+ **(연속)뉴스 목록 조회**
-    + 더 보기 버튼을 눌러 요청을 받았을 때 그 다음 요청에 대한 결과 반환
-    + get '/:curdata'
-    + 연속 된 요청 처리
-+ **passport 도입**
-    + 새로운 스택 도입을 위한 공부
-    + 전체적인 구조 이해
-+ **signin 기능 추가**
-    + 일반 사용자 로그인, db 조회
-    + post '/signin'
-    + 토큰 생성
-+ **signout 기능 추가**
-    + 로그아웃 처리 후 세션 삭제
-    + post '/signout'
-    + 로그인 정보가 담긴 세션 삭제
-+ **signup 기능 추가**
-    + 회원가입 시 사용자 정보 db 등록 
-    + post /signup
-    + passportjs 인증
-+ **MyPage 정보 조회**
-    + 마이페이지에서 유저 개인정보 조회
-    + get '/mypage'
-+ **MyPage 정보 수정**
-    + 개인정보 수정 및 구독 유지 및 취소 기능
-    + patch '/mypage'
-+ **개별 기사 정보 조회 기능**
-    + 개별 기사 정보 조회 및 조회수 1 추가
-    + get /:article_id
-    + 해당 기사 조회수 + 1
-+ **구독 신청 기능**
-    + 해당 유저의 구독 여부 전환
-    + post '/subscribe'
-+ **시각화를 위한 통계 자료**
-    + 크롤링한 데이터 기초 통계 분석 후 결과 전달
-    + get '/visual'
-    + 유저 성별 통계
-    + 현 시점으로부터 지난 한 달 간의 기사 분야별 갯수
-    + 일별 기사 분야별 갯수
-+ **기사 정보 크롤링**
-    + 클라이언트에 보낼 뉴스 기사 정보를 가져오기 위한 크롤링
-    + 검색 키워드 선정, url 선정
-    + 사이트 크롤링 test
-    + 사이트1 크롤링
-    + 사이트2 크롤링
-    + 사이트3 크롤링
-+ **기고글에 대한 요청 기능**
-    + 사용자가 요청한 기고한 글에 대한 게시 / 수정 / 삭제 요청
-+ **마이페이지 기고 처리 현황 정보**
-    + 요청한 기고 정보의 진행 상황 확인
-    + get '/contribution'
-+ **DB Seed Setting**
-    + 설정된 스키마에 DB 시드 데이터 추가
-    + DB 스키마에 맞게 dummy data 제작
-    + DB Seed 추가
-    + 각 테이블에서 자료 받아와지는지 test
-+ **sign up 이메일 인증**
-    + 회원가입 시 이메일 인증
-    + 임시 DB 생성
-    + nodemailer를 통한 인증 메일 발송
-    + 링크 클릭 시 인증 완료
-+ **관리자 권한 계정**
-    + 관리자 계정 정보를 위한 DB 생성
-    + 관리자 계정 DB 모델 정의
-    + 일반 유저보다 높은 권한 부여 및 처리
+### Common
+- GitHub READEME.MD 작성
+- wiki 정리
+- BackEnd 기능 Flowchart 작성
+- 팀 발표 시연 영상
+- 이용 약관 작성
+
+### Deploy
+- EC2 / S3 설정
+- 클라이언트 및 서버 개발환경 초기 세팅
+- 서버 클라이언트 연결 확인
+- Cloudfront 세팅 및 캐시 설정
+- CodeBuild / CodeDeploy / CodePipeline 을 이용한 배포 자동화
+- 도메인 구매 및 인증서 발급
+- 클라이언트 및 서버 HTTPS 배포
+- 환경변수 설정
+- 배포 실시간 점검 및 디버깅
+
+### Server
+- **Auth**
+  - passport config 설계
+  - passport local 로그인 정책 설정
+  - passport-jwt 인증 정책 설정
+  - 쿠키를 이용한 인증 함수 작성
+  - 미들웨어를 설정해 권한이 필요한 요청에 대한 인증 구현
+
+- **Subscribe**
+  - 구독 화면에서의 신청 기능 구현
+  - 구독자 DB에 추가 및 유저 정보 DB 업데이트
+
+- **Subscribe Newsletter**
+  - 뉴스레터에 삽입될 데이터 수집
+    - 당일에 수집된 기사 최대 4개를 가능한 키워드 중복 없이 추출하는 알고리즘 구현
+    - 아직 추천되지 않았던 글 중 가장 높은 기고글 추출
+    - 이메일을 받는 유저가 회원가입 한 유저인지 확인하여 수신자 이름 설정
+  - Nodemailer를 이용한 이메일 발송 구현
+  - 구독자 뉴스레터 ejs 폼 작성
+    - 삼항연산자를 통해 받은 정보에 따라 다르게 출력되는 메시지 설정
+    - 반복문과 조건문을 통한 이메일 컨텐츠 출력 설정
+  - 구독 해지 링크 연결
+
+- **Landing**
+  - 랜딩 화면에서의 이용자 수 조회
+
+- **SignIn**
+  - 인증에 필요할 토큰 발급
+  - 클라이언트에서 필요한 정보 response
+
+- **SignOut**
+  - 쿠키에 담긴 토큰 삭제
 
 </details>
 
