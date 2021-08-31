@@ -41,7 +41,7 @@
 ## Haeun
 * **Role**: Team Member
 * **Position**: BE(Back-End)
-* **Stack**: Nodejs, Cheerio, Express, Mongoose, MongoDB, MongoDB Atlas, Node-schedule, Redis, Passport
+* **Stack**: Nodejs, Bcrypt, Cheerio, Express, Mongoose, MongoDB, MongoDB Atlas, Node-schedule, Redis, Passport
 <details>
 <summary>👩‍💻 Contribution</summary>
 
@@ -114,6 +114,7 @@
 - **MyPage**
     - 회원가입한 사용자의 정보 및 등록한 기고글 전체 조회 기능 구현 
     - 정보 수정 요청 시 유저 정보 변경 기능 구현
+        - 비밀번호 해시값 비교 검사 및 해싱
         - 구독 정보 변경
         - 성별, 직무, 사용 언어 변경
         - 닉네임 변경 (중복 여부 check)
