@@ -47,7 +47,7 @@
 
 ### Common
 - API 문서 작성
-- BackEnd SR 정리
+- BackEnd & 전체 SR 정리
 - BackEnd 기능 Flowchart 작성 
 - 팀 발표 Script 작성 
 
