@@ -154,7 +154,7 @@
 ## HyoSeung
 * **Role**: Team Leader
 * **Position**: BE(Back-End)
-* **Stack**: Nodejs, ejs, Express, Node-schedule, Nodemailer, Passport, JWT, AWS(CodePipeline, CloudFront, CodeDeploy, CodeBuild)
+* **Stack**: Nodejs, ejs, Express, bcrypt, Node-schedule, Nodemailer, Passport, JWT, AWS(CodePipeline, CloudFront, CodeDeploy, CodeBuild)
 <details>
 <summary>👨‍💻 Contribution </summary>
 
@@ -204,7 +204,23 @@
 
 - **SignIn**
   - 인증에 필요할 토큰 발급
+  - 받아온 비밀번호 해싱 후 디비 값 비교
   - 클라이언트에서 필요한 정보 response
+
+- **SignUp**
+  - 이메일 유효성 검사
+  - 이메일 및 닉네임 중복 검사
+  - 이메일 인증 여부(VerifyEmail 조회) 검사
+  - 받아온 패스워드 해싱 후 디비 저장
+  - 회원가입 완료 시 VerifyEmail에 저장된 이메일 삭제
+
+- **SignUp Auth Email**
+  - 이메일 유효성 및 중복 검사
+  - 이메일 인증 ejs 폼 작성
+  - 이메일 인증 링크 생성
+  - 클라이언트 이메일 인증 컴포넌트 작성
+  - VerifyEmail 디비 저장
+  - 인증 후 setTimeOut을 이용한 자동 삭제 설정
 
 - **SignOut**
   - 권한 요청의 토큰 검사
