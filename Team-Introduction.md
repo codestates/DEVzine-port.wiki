@@ -50,16 +50,41 @@
 - BackEnd SR 정리
 - BackEnd 기능 Flowchart 작성 
 - 팀 발표 Script 작성 
-### **Server**
-    + API 문서 작성
-+ **DB**
-    + MongoDB, Mongoose 설치 
-    + API 문서 작성
-    + DB 연결
-    + 데이터 모델 정의
-+ **Deploy Test**
-    + 배포 된 클라이언트 / 서버 / DB 연결 확인
-    + 클라이언트에서 서버에 요청을 보내면 DB에서 받아온 정보를 반환하는 메시지 클라이언트에서 확인
+
+### Server
+- **Setting**
+    - 전체 Controllers & Routers 설치 
+    - 로컬, 배포 서버와 DB 연결
+- **Automation**
+    - Node-schedule 를 활용한 기사 크롤링 자동화 (월-토 오전 6시)
+    - Node-schedule 를 활용한 이메일 발송 자동화 (월-토 오전 7시)
+- **Admin**
+    - 전체 승인 기고글 조회 
+- **Cache**
+    - Redis 인스턴스 생성 및 서버 연결
+    - Caching 설계도 작성
+    - Articles Cache
+        - 최근 2주 기사 캐싱 함수 구현
+        - 기
+- **Crawler**
+    - 
+- **Users**
+    - 회원탈퇴 시 등록된 기고자명 'anonymous' 로 변경
+
+
+### DB
+- MongoDB Atlas 설치 : 배포용, 개발용
+- DB Schema 설계 : 9개 Collections
+- DB Models 생성 : 8개 Models
+- DB Options 정리 : 7개 세부 Field
+- DB Seed Data 생성 및 추가 : 
+    - Admin 1 개
+    - Articles 120 개 
+    - Contributions 15 개
+    - Newsletter 3 개
+    - Subscribers 4 개
+    - Users 64 개
+
 + **서버 및 클라이언트 https 배포 완료***
     + s3, ec2 설치
     + 파이프라인 생성
