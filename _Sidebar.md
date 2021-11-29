@@ -5,6 +5,7 @@
 - Plan
   - [Requirements](https://github.com/codestates/DEVzine-port/wiki/Requirements)
   - [DB schema](https://github.com/codestates/DEVzine-port/wiki/DB-Schema)
+  - [Wireframe](https://github.com/codestates/DEVzine-port/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/DEVzine-port/wiki/UI-Design)
   - [Features](https://github.com/codestates/DEVzine-port/wiki/Features)
   - [API Documentation](https://github.com/codestates/DEVzine-port/wiki/API-Documentation)
