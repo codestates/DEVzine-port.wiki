@@ -11,5 +11,4 @@
   - [API Documentation](https://github.com/codestates/DEVzine-port/wiki/API-Documentation)
   - [Flow Chart](https://github.com/codestates/DEVzine-port/wiki/Flow-Chart)
 - Tech
-  - [Tech References](https://github.com/codestates/DEVzine-port/wiki/Tech-References)
   - [Stack](https://github.com/codestates/DEVzine-port/wiki/Stack)
